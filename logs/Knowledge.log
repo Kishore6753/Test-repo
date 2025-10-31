@@ -35,3 +35,26 @@
 2025-10-31 12:07:26,543 - Knowledge - INFO - knowledge worker kw1 start
 2025-10-31 12:07:26,637 - Knowledge - INFO - Saving knowledge to Redis...
 2025-10-31 12:07:26,651 - Knowledge - INFO - Knowledge saved to Redis successfully
+2025-10-31 12:15:21,343 - Knowledge - INFO - Created shared MongoDB connection pool
+2025-10-31 12:15:21,343 - Knowledge - INFO - Starting Knowledge Graph processing with 50 threads
+2025-10-31 12:15:21,344 - Knowledge - INFO - Initial configuration: chunk_size=65536, max_cache_size=500
+2025-10-31 12:15:21,937 - Knowledge - INFO - 🔍 _load_persisted_knowledge called - checking for Redis optimization
+2025-10-31 12:15:21,939 - Knowledge - WARNING - ❌ load_from_redis method not found - Redis support not attached
+2025-10-31 12:15:21,941 - Knowledge - INFO - load persisted knowledge: begin
+2025-10-31 12:15:21,946 - Knowledge - INFO - Loaded 0 files from persisted knowledge
+2025-10-31 12:15:21,947 - Knowledge - INFO - load persisted knowledge: end
+2025-10-31 12:15:21,948 - Knowledge - WARNING - No persisted knowledge found. Files will be queued during start()
+2025-10-31 12:15:21,957 - Knowledge - INFO - Redis support added with prefix knowledge:b5138f3:
+2025-10-31 12:15:21,968 - Knowledge - INFO - Starting knowledge initialization for ID: 2UhI7U-b5138f3
+2025-10-31 12:15:21,969 - Knowledge - INFO - 🔍 Checking Redis for build_id: b5138f3
+2025-10-31 12:15:21,969 - Knowledge - INFO - 🔍 Full session ID: 2UhI7U-b5138f3
+2025-10-31 12:15:21,969 - Knowledge - INFO - 🔍 Redis prefix will be: knowledge:b5138f3:
+2025-10-31 12:15:21,970 - Knowledge - INFO - 🔍 Using attached load_from_redis() method
+2025-10-31 12:15:21,970 - Knowledge - INFO - 🔍 Attempting to load knowledge from Redis...
+2025-10-31 12:15:21,970 - Knowledge - INFO - 🔍 Using derived instance_id for Redis lookup: b5138f3
+2025-10-31 12:15:24,019 - Knowledge - INFO - ✅ Redis cache found! Loading knowledge...
+2025-10-31 12:15:24,021 - Knowledge - INFO - ✅ Successfully loaded from Redis: 0 files
+2025-10-31 12:15:24,023 - Knowledge - INFO - ✅ Redis load complete: 0 files in 2.05s
+2025-10-31 12:15:24,023 - Knowledge - INFO - ⚡ Total Redis path: 2.05s (vs ~300s from disk)
+2025-10-31 12:15:24,041 - Knowledge - INFO - Saving knowledge to Redis...
+2025-10-31 12:15:24,056 - Knowledge - INFO - Knowledge saved to Redis successfully
